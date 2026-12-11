@@ -1,0 +1,13 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.venv/
+.env
+.env.*
+.colab-bootstrap/
+.colab-cli/
+runs/
+work_logs/
+*.pt
+*.pth
